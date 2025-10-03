@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Slider?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="450.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/22" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.madesystems.introduccionalaanimacionporcomputadora.controller.AnimacionControladaController">
+    <children>
+        <Pane fx:id="paneVisual" layoutX="43.0" layoutY="25.0" prefHeight="259.0" prefWidth="499.0" />
+
+        <Button fx:id="btnIniciar" defaultButton="true" layoutX="43.0" layoutY="321.0" mnemonicParsing="false" onAction="#onIniciar" text="Iniciar Animación" textFill="#c60909">
+         <font>
+            <Font name="Arial Rounded MT Bold" size="13.0" />
+         </font></Button>
+        <Button fx:id="btnDetener" defaultButton="true" layoutX="190.0" layoutY="321.0" mnemonicParsing="false" onAction="#onDetener" text="Detener Animación" textFill="#c60f0f">
+         <font>
+            <Font name="Arial Rounded MT Bold" size="13.0" />
+         </font></Button>
+        <Button fx:id="btnVolver" defaultButton="true" layoutX="446.0" layoutY="321.0" mnemonicParsing="false" onAction="#onVolver" text="Volver Al Menú" textFill="#0e0eb2">
+         <font>
+            <Font name="Arial Rounded MT Bold" size="13.0" />
+         </font></Button>
+
+        <Button fx:id="btnRotateLeft" defaultButton="true" layoutX="43.0" layoutY="370.0" mnemonicParsing="false" onAction="#onRotateLeft" text="Girar Izquierda" textFill="#bf0d0d">
+         <font>
+            <Font name="Arial Rounded MT Bold" size="13.0" />
+         </font></Button>
+        <Button fx:id="btnRotateRight" defaultButton="true" layoutX="165.0" layoutY="370.0" mnemonicParsing="false" onAction="#onRotateRight" text="Girar Derecha" textFill="#c61010">
+         <font>
+            <Font name="Arial Rounded MT Bold" size="13.0" />
+         </font></Button>
+        <Button fx:id="btnRotateUp" defaultButton="true" layoutX="282.0" layoutY="370.0" mnemonicParsing="false" onAction="#onRotateUp" text="Girar Arriba" textFill="#940c0c">
+         <font>
+            <Font name="Arial Rounded MT Bold" size="13.0" />
+         </font></Button>
+        <Button fx:id="btnRotateDown" defaultButton="true" layoutX="383.0" layoutY="370.0" mnemonicParsing="false" onAction="#onRotateDown" text="Girar Abajo" textFill="#bc1111">
+         <font>
+            <Font name="Arial Rounded MT Bold" size="13.0" />
+         </font></Button>
+
+        <Slider fx:id="sliderSpeed" layoutX="43.0" layoutY="410.0" max="5.0" min="0.1" prefWidth="420.0" value="1.0" />
+    </children>
+</AnchorPane>
